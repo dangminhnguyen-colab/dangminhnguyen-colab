@@ -1,7 +1,7 @@
 # 💫About Me :
 Hello word !
     I am developer 
-          I 16 year olds
+          I 17 year olds
      My nickname hacker: KiLLuaX , Sofia448
 
 ## 🌐Socials
