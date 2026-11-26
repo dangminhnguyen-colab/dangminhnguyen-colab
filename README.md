@@ -2,7 +2,7 @@
 Hello word !
     I am developer 
           I 17 year olds
-     My nickname hacker: KiLLuaX , Sofia448
+     My nickname hacker: KiLLuaX , Sofia448, s0ph1a448ra1ner
 
 ## 🌐Socials
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/minhdang2lai/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/devstackHIHI) 
